@@ -64,12 +64,14 @@ async function handleFormSubmit(form, successMessage, closeModalAfter = false) {
     }
 
     // Реальная отправка на Formspree
-    const response = await fetch(action, {
-      method: 'POST',
-      body: new FormData(form),
-      headers: { 'Accept': 'application/json' }
-    });
-
+    const TG_TOKEN = '9057355087:AAHvyEImvx_aS5iN3nPKVOfaD5hqAZarBmA';
+const TG_CHAT  = '6161364321';
+const text = `Новая заявка!\nИмя: ${formData.get('name')}\nТелефон: ${formData.get('phone')}\nТовар: ${formData.get('product') || '—'}`;
+await fetch(`https://api.telegram.org/bot${TG_TOKEN}/sendMessage`, {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({ chat_id: TG_CHAT, text })
+});
     if (response.ok) {
       alert(successMessage);
       form.reset();
