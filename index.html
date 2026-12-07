@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nail Beauty — премиальные товары для ногтей: гель-лаки, пилки, топы, базы.">
+  <meta name="theme-color" content="#6D28D9">
+  <title>Nail Beauty — всё для идеального маникюра</title>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💅</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= ШАПКА ================= -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#/" class="logo">Nail<span>Beauty</span></a>
+
+      <nav class="nav" id="nav">
+        <a href="#/" class="nav__link" data-route="/">Главная</a>
+        <a href="#/catalog" class="nav__link" data-route="/catalog">Каталог</a>
+        <a href="#/about" class="nav__link" data-route="/about">О бренде</a>
+        <a href="#/delivery" class="nav__link" data-route="/delivery">Доставка</a>
+        <a href="#/contacts" class="nav__link" data-route="/contacts">Контакты</a>
+      </nav>
+
+      <a href="#/contacts" class="btn btn--primary header__cta">Связаться</a>
+      <button class="burger" id="burger" aria-label="Открыть меню">☰</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= ГЛАВНАЯ ================= -->
+    <section class="page" id="page-home">
+      <div class="hero">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <span class="hero__badge">✦ Премиум-товары для ногтей</span>
+            <h1 class="hero__title">Всё для идеального<br><em>маникюра</em></h1>
+            <p class="hero__subtitle">
+              Гель-лаки, пилки, топы и базы от проверенных брендов.
+              Стойкость до 3 недель, доставка по России и Беларуси.
+            </p>
+            <div class="hero__actions">
+              <a href="#/catalog" class="btn btn--yellow btn--lg">Перейти в каталог</a>
+              <a href="#/about" class="btn btn--ghost btn--lg">О бренде</a>
+            </div>
+          </div>
+          <div class="hero__decor" aria-hidden="true">
+            <span class="hero__circle hero__circle--1"></span>
+            <span class="hero__circle hero__circle--2"></span>
+            <span class="hero__circle hero__circle--3"></span>
+          </div>
+        </div>
+      </div>
+
+      <section class="advantages">
+        <div class="container">
+          <div class="advantages__grid">
+            <div class="advantage">
+              <div class="advantage__icon">✨</div>
+              <h3 class="advantage__title">Премиум качество</h3>
+              <p class="advantage__text">Только проверенные бренды и сертифицированная продукция</p>
+            </div>
+            <div class="advantage">
+              <div class="advantage__icon">🚚</div>
+              <h3 class="advantage__title">Быстрая доставка</h3>
+              <p class="advantage__text">Отправка в день заказа, доставка от 1 дня</p>
+            </div>
+            <div class="advantage">
+              <div class="advantage__icon">💳</div>
+              <h3 class="advantage__title">Удобная оплата</h3>
+              <p class="advantage__text">Оплата при получении или переводом на карту</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Хиты продаж</h2>
+            <p class="section__subtitle">Самые популярные товары у наших клиентов</p>
+          </div>
+          <div class="catalog" id="featuredGrid"></div>
+          <div class="center-btn">
+            <a href="#/catalog" class="btn btn--outline btn--lg">Смотреть весь каталог</a>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ================= КАТАЛОГ ================= -->
+    <section class="page" id="page-catalog">
+      <div class="container page__inner">
+        <div class="page__head">
+          <h1 class="page__title">Каталог товаров</h1>
+          <p class="page__subtitle">Выберите товар — откроется подробное описание</p>
+        </div>
+        <div class="catalog" id="catalogGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= СТРАНИЦА ТОВАРА ================= -->
+    <section class="page" id="page-product">
+      <div class="container page__inner" id="productContainer"></div>
+    </section>
+
+    <!-- ================= О БРЕНДЕ ================= -->
+    <section class="page" id="page-about">
+      <div class="container page__inner">
+        <div class="page__head">
+          <h1 class="page__title">О бренде Nail Beauty</h1>
+          <p class="page__subtitle">Красота начинается с заботы о деталях</p>
+        </div>
+
+        <div class="about-hero">
+          <div class="about-hero__text">
+            <p>Мы — команда мастеров маникюра с опытом более 5 лет. Устав от некачественных материалов, мы решили собрать в одном месте только те товары, которые используем сами каждый день.</p>
+            <p>Наш подход прост: если продукт не проходит нашу собственную проверку — он не попадает в каталог. Мы тестируем каждый гель-лак, каждую пилку и каждый топ на реальных клиентах, чтобы вы получали только проверенное качество.</p>
+          </div>
+        </div>
+
+        <div class="values">
+          <div class="value-card">
+            <div class="value-card__icon">🎯</div>
+            <h3>Только проверенное</h3>
+            <p>Каждый товар проходит личный тест наших мастеров перед попаданием в каталог</p>
+          </div>
+          <div class="value-card">
+            <div class="value-card__icon">💎</div>
+            <h3>Премиум-качество</h3>
+            <p>Работаем напрямую с производителями и официальными дистрибьюторами</p>
+          </div>
+          <div class="value-card">
+            <div class="value-card__icon">🤝</div>
+            <h3>Забота о клиенте</h3>
+            <p>Поможем с выбором, ответим на вопросы и подберём продукт под вашу задачу</p>
+          </div>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat"><span class="stat__num">5+</span><span class="stat__label">лет опыта</span></div>
+          <div class="stat"><span class="stat__num">2000+</span><span class="stat__label">довольных клиентов</span></div>
+          <div class="stat"><span class="stat__num">100%</span><span class="stat__label">сертификация</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ДОСТАВКА ================= -->
+    <section class="page" id="page-delivery">
+      <div class="container page__inner">
+        <div class="page__head">
+          <h1 class="page__title">Доставка и оплата</h1>
+          <p class="page__subtitle">Отправляем в Россию и Беларусь</p>
+        </div>
+
+        <div class="delivery__grid">
+          <div class="delivery__item">
+            <h3 class="delivery__title">🚚 Доставка по России</h3>
+            <ul class="delivery__list">
+              <li>СДЭК — от 250 ₽, 2–5 дней</li>
+              <li>Почта России — от 200 ₽, 3–7 дней</li>
+              <li>Курьер по городу — от 150 ₽, в день заказа</li>
+              <li>Самовывоз — бесплатно</li>
+            </ul>
+          </div>
+          <div class="delivery__item">
+            <h3 class="delivery__title">🌍 Доставка в Беларусь</h3>
+            <ul class="delivery__list">
+              <li>СДЭК — от 15 BYN, 3–7 дней</li>
+              <li>Европочта — от 12 BYN, 4–8 дней</li>
+              <li>Возможна отправка при заказе от 50 BYN</li>
+            </ul>
+          </div>
+          <div class="delivery__item">
+            <h3 class="delivery__title">💳 Оплата</h3>
+            <ul class="delivery__list">
+              <li>Перевод на карту СБП</li>
+              <li>Оплата при получении (наличные/карта)</li>
+              <li>Оплата по счёту для юр. лиц</li>
+            </ul>
+          </div>
+          <div class="delivery__item">
+            <h3 class="delivery__title">📦 Упаковка</h3>
+            <ul class="delivery__list">
+              <li>Каждый товар в индивидуальной упаковке</li>
+              <li>Дополнительная защита хрупких товаров</li>
+              <li>Подарочная упаковка по запросу</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= КОНТАКТЫ ================= -->
+    <section class="page" id="page-contacts">
+      <div class="container page__inner">
+        <div class="page__head">
+          <h1 class="page__title">Свяжитесь с нами</h1>
+          <p class="page__subtitle">Ответим на вопросы и поможем с выбором</p>
+        </div>
+
+        <div class="contacts">
+          <div class="contacts__info">
+            <ul class="contacts__list">
+              <li>📞 <a href="tel:+79000000000">+7 (900) 000-00-00</a></li>
+              <li>✉️ <a href="mailto:hello@nailbeauty.ru">hello@nailbeauty.ru</a></li>
+              <li>✈️ Telegram: <a href="https://t.me/" target="_blank" rel="noopener">@nailbeauty</a></li>
+            </ul>
+            <div class="contacts__socials">
+              <a href="https://t.me/" target="_blank" rel="noopener" class="social" aria-label="Telegram">TG</a>
+              <a href="https://wa.me/79000000000" target="_blank" rel="noopener" class="social" aria-label="WhatsApp">WA</a>
+              <a href="https://instagram.com/" target="_blank" rel="noopener" class="social" aria-label="Instagram">IG</a>
+            </div>
+            <p class="contacts__note">Работаем ежедневно с 10:00 до 20:00 (МСК)</p>
+          </div>
+
+          <!-- Форма обратной связи -->
+          <form class="form" id="contactForm" novalidate>
+            <input type="text" name="name" placeholder="Ваше имя *" required>
+            <input type="tel" name="phone" placeholder="Телефон *" required>
+            <input type="text" name="telegram" placeholder="Telegram (необязательно)">
+            <textarea name="message" rows="4" placeholder="Сообщение *" required></textarea>
+            <button type="submit" class="btn btn--primary">Отправить</button>
+            <p class="form__note">Нажимая «Отправить», вы соглашаетесь с обработкой персональных данных.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= ПОДВАЛ ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#/" class="logo">Nail<span>Beauty</span></a>
+      <p class="footer__copy">© 2026 Nail Beauty. Все права защищены.</p>
+      <div class="footer__socials">
+        <a href="https://t.me/" target="_blank" rel="noopener" class="social">TG</a>
+        <a href="https://wa.me/79000000000" target="_blank" rel="noopener" class="social">WA</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener" class="social">IG</a>
+      </div>
+    </div>
+    <p class="footer__disclaimer">* Instagram — продукт компании Meta, признанной экстремистской организацией и запрещённой в РФ.</p>
+  </footer>
+
+  <!-- ================= МОДАЛЬНОЕ ОКНО ЗАКАЗА ================= -->
+  <div class="modal" id="orderModal" aria-hidden="true">
+    <div class="modal__overlay" data-close></div>
+    <div class="modal__content" role="dialog" aria-modal="true">
+      <button class="modal__close" id="modalClose" aria-label="Закрыть">×</button>
+      <h2 class="modal__title">Оформление заказа</h2>
+      <div class="order-preview" id="orderPreview"></div>
+
+      <form class="form" id="orderForm" novalidate>
+        <input type="text" name="name" placeholder="Ваше имя *" required>
+        <input type="tel" name="phone" placeholder="Телефон *" required>
+        <input type="text" name="telegram" placeholder="Telegram (необязательно)">
+        <input type="hidden" name="product" id="orderProduct">
+        <input type="hidden" name="quantity" id="orderQuantity">
+        <input type="hidden" name="total" id="orderTotal">
+        <button type="submit" class="btn btn--primary">Отправить заявку</button>
+        <p class="form__note">* Обязательные поля. Мы свяжемся с вами для подтверждения.</p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
